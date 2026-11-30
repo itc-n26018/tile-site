@@ -166,10 +166,22 @@ main > h2 {
 }
 
 @media (max-width: 767px) {
+    .site-header {
+        padding: 16px 12px;
+    }
+    .site-header h1 {
+        font-size: 1.5em;
+    }
+    .site-header p {
+        font-size: 0.8em;
+    }
     .container {
         flex-direction: column;
+        margin: 16px auto;
+        gap: 16px;
     }
     .tiles {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
+        gap: 12px;
     }
 }
